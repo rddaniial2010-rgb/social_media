@@ -29,8 +29,19 @@ root.render(
 const name="makhachev"
 const fruit="apple"
 const number=21
-console.log(`my name is ${name} i love ${fruit} i fould eat ${number} items`)
+// console.log(`my name is ${name} i love ${fruit} i fould eat ${number} items`)
+
+let number2 = [1, 2, 3, 4, 5, 6, 12, 32]
+let inSaquered = number2.map(function(el){
+  return el*el
+})
+
+console.log(inSaquered)
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
+
+
+
+
